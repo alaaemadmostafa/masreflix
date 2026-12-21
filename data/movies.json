@@ -1,0 +1,158 @@
+[
+  {
+    "id": 1,
+    "title": "Aquaman",
+    "alias": [
+      "aquaman"
+    ],
+    "year": 2018,
+    "rating": 6.8,
+    "poster": "assets/images/aquaman.jpg",
+    "storyline": "Arthur Curry learns that he is the heir to the underwater kingdom of Atlantis.",
+    "genre_ids": [
+      4
+    ],
+    "section": "trending"
+  },
+  {
+    "id": 2,
+    "title": "Asal Eswed",
+    "alias": [
+      "asal-eswed",
+      "black honey",
+      "عسل اسود"
+    ],
+    "year": 2010,
+    "rating": 7.6,
+    "poster": "assets/images/asal-eswed.jpg",
+    "storyline": "An Egyptian man returns home after twenty years in America and faces cultural shocks.",
+    "genre_ids": [
+      5
+    ],
+    "section": "discover"
+  },
+  {
+    "id": 3,
+    "title": "Avengers: Age of Ultron",
+    "alias": [
+      "avengers-age-of-ultron"
+    ],
+    "year": 2015,
+    "rating": 7.3,
+    "poster": "assets/images/avengers-ultron.jpg",
+    "storyline": "Earth's mightiest heroes must stop Ultron from enacting his terrible plan.",
+    "genre_ids": [
+      4
+    ],
+    "section": "trending"
+  },
+  {
+    "id": 4,
+    "title": "The Blue Elephant",
+    "alias": [
+      "the-blue-elephant",
+      "el feel el azraq",
+      "الفيل الأزرق"
+    ],
+    "year": 2014,
+    "rating": 8.0,
+    "poster": "assets/images/blue-elephant.jpg",
+    "storyline": "A psychiatrist returns to work after five years and is asked to evaluate a mysterious case.",
+    "genre_ids": [
+      3
+    ],
+    "section": "discover"
+  },
+  {
+    "id": 5,
+    "title": "Gaalatny Mogriman",
+    "alias": [
+      "gaalatny-mogriman",
+      "جعلتني مجرما"
+    ],
+    "year": 2006,
+    "rating": 7.4,
+    "poster": "assets/images/gaalatny-mogriman.jpg",
+    "storyline": "A comedy about a man who gets caught in a hilarious web of misunderstandings.",
+    "genre_ids": [
+      5
+    ],
+    "section": "discover"
+  },
+  {
+    "id": 6,
+    "title": "Harry Potter",
+    "alias": [
+      "harry-potter"
+    ],
+    "year": 2001,
+    "rating": 7.6,
+    "poster": "assets/images/harry-potter.jpg",
+    "storyline": "A young wizard begins his journey at Hogwarts School of Witchcraft and Wizardry.",
+    "genre_ids": [
+      2
+    ],
+    "section": "trending"
+  },
+  {
+    "id": 7,
+    "title": "La La Land",
+    "alias": [
+      "la-la-land"
+    ],
+    "year": 2016,
+    "rating": 8.0,
+    "poster": "assets/images/la-la-land.jpg",
+    "storyline": "A jazz pianist and an aspiring actress fall in love while chasing their dreams in Los Angeles.",
+    "genre_ids": [
+      1
+    ],
+    "section": "discover"
+  },
+  {
+    "id": 8,
+    "title": "New Avengers: Assembled",
+    "alias": [
+      "new-avengers-assembled"
+    ],
+    "year": 2023,
+    "rating": 7.5,
+    "poster": "assets/images/new-avengers-assembled.jpg",
+    "storyline": "A new team of heroes unites to protect the world from emerging threats.",
+    "genre_ids": [
+      4
+    ],
+    "section": "trending"
+  },
+  {
+    "id": 9,
+    "title": "New Avengers",
+    "alias": [
+      "new-avengers"
+    ],
+    "year": 2022,
+    "rating": 7.2,
+    "poster": "assets/images/new-avengers.jpg",
+    "storyline": "Iconic heroes band together for an action-packed mission.",
+    "genre_ids": [
+      4
+    ],
+    "section": "discover"
+  },
+  {
+    "id": 10,
+    "title": "Spider-Man: No Way Home",
+    "alias": [
+      "spider-man-no-way-home",
+      "spiderman"
+    ],
+    "year": 2021,
+    "rating": 8.2,
+    "poster": "assets/images/spiderman.jpg",
+    "storyline": "With Spider-Man's identity revealed, Peter asks Doctor Strange for help.",
+    "genre_ids": [
+      4
+    ],
+    "section": "trending"
+  }
+]

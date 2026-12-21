@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MASREFLIX | Guess the Movie</title>
+  <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Manrope:wght@400;500;600&amp;display=swap" />
+  <link rel="stylesheet" type="text/css" href="css/global.css" />
+  <link rel="stylesheet" type="text/css" href="css/interactive.css" />
+</head>
+<body>
+  <!-- Navbar, same on every page -->
+  <div class="navbar">
+    <div class="container nav-content">
+      <a class="logo" href="index.html">MASREFLIX</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="game.html" class="active">Game</a></li>
+        <li><a href="tierlist.html">TierList</a></li>
+        <li><a href="watchlist.html">WatchList</a></li>
+        <li><a href="contact.html">Support</a></li>
+      </ul>
+      <div class="nav-actions">
+        <span>|</span>
+        <a href="discover.html" title="Search">&#128269;</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container game">
+  <div class="page-head flush">
+    <h1>Guess the Movie</h1>
+    <p>The image starts heavily pixelated. Guess early for more points, or reduce the pixelation to see more. English and Arabic titles both work.</p>
+  </div>
+
+  <div class="game-status">
+    <p class="game-stats">Round <strong id="round">1</strong> of <strong id="total">5</strong> &#160;&#8226;&#160; Score <strong id="score">0</strong></p>
+    <div class="hearts" id="hearts"></div>
+  </div>
+
+  <div class="level">
+    <div class="level-label"><span>Pixelation level</span><span id="levelText">1 / 7</span></div>
+    <div class="level-track" id="levelTrack">
+      <div class="level-fill" id="levelFill"></div>
+    </div>
+  </div>
+
+  <div class="game-frame" id="gameFrame">
+    <div class="game-over" id="gameOver">
+      <h2 id="overTitle"></h2>
+      <p id="overText"></p>
+      <button class="btn-gold" id="playAgain" type="button">Play again</button>
+    </div>
+  </div>
+
+  <div class="game-actions">
+    <button class="btn-dark" id="reduceBtn" type="button">Reduce Pixelation</button>
+    <button class="btn-dark" id="hintBtn" type="button">Hint</button>
+  </div>
+  <p class="hint-box" id="hintBox"></p>
+
+  <form id="guessForm" action="game.html"><div class="guess-form">
+    <label class="visually-hidden" for="guess">Your guess</label>
+    <input id="guess" type="text" />
+    <button class="btn-gold" type="submit">Guess</button></div>
+  </form>
+  <p class="feedback" id="feedback"></p>
+</div>
+
+  <!-- Footer -->
+  <div class="footer-space"></div>
+  <div class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Home</h4>
+          <ul><li><a href="index.html">Categories</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Movies</h4>
+          <ul>
+            <li><a href="discover.html">Genres</a></li>
+            <li><a href="index.html#trending">Trending</a></li>
+            <li><a href="discover.html">New Release</a></li>
+            <li><a href="index.html#favorites">Popular</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Game</h4>
+          <ul><li><a href="game.html">Guess the Movie</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Tier List</h4>
+          <ul>
+            <li><a href="tierlist.html">Rank</a></li>
+            <li><a href="tierlist.html">Movies</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul><li><a href="contact.html">Contact Us</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect With Us</h4>
+          <div class="social-icons">
+            <a href="#" title="Facebook">f</a>
+            <a href="#" title="Twitter">t</a>
+            <a href="#" title="LinkedIn">in</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&#169;2026 MASREFLIX, All Rights Reserved</p>
+        <div class="footer-legal">
+          <a href="#">Terms of Use</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="text/javascript" src="js/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MASREFLIX | Home</title>
+  <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Manrope:wght@400;500;600&amp;display=swap" />
+  <link rel="stylesheet" type="text/css" href="css/global.css" />
+  <link rel="stylesheet" type="text/css" href="css/home.css" />
+  <link rel="stylesheet" type="text/css" href="css/interactive.css" />
+</head>
+<body>
+  <!-- Navbar, same on every page -->
+  <div class="navbar">
+    <div class="container nav-content">
+      <a class="logo" href="index.html">MASREFLIX</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="game.html">Game</a></li>
+        <li><a href="tierlist.html">TierList</a></li>
+        <li><a href="watchlist.html">WatchList</a></li>
+        <li><a href="contact.html">Support</a></li>
+      </ul>
+      <div class="nav-actions">
+        <span>|</span>
+        <a href="discover.html" title="Search">&#128269;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- DVD header: disc carousel and TV, filled by js/header.js -->
+  <div class="dvd-hero">
+    <div class="dvd-library">
+      <div class="now-playing">
+        <p id="now-meta" class="now-meta"></p>
+        <h1 id="now-title" class="now-title">MASREFLIX</h1>
+        <p id="now-tagline" class="now-tagline"></p>
+        <a id="now-link" class="now-link" href="discover.html">OPEN ORIGINAL TRAILER &#8599;</a>
+      </div>
+      <div id="disc-track" class="disc-track"></div>
+    </div>
+    <div class="tv-stage">
+      <div class="tv-floor"></div>
+      <div class="tv">
+        <img class="tv-photo" src="assets/images/header/tv.png" width="1085" height="885" alt="Retro television on top of a DVD player" />
+        <div id="tv-screen" class="tv-screen"></div>
+        <button type="button" id="tv-channel" class="tv-channel" title="Change screen mode">CH</button>
+      </div>
+      <p class="tv-hint">FRONT DISC CONTROLS PLAYBACK</p>
+    </div>
+  </div>
+
+  <!-- Movie rows, filled by js/home.js -->
+  <div id="trending" class="movie-section container">
+    <h2>Trending Movies</h2>
+    <div id="trending-row" class="movie-row"></div>
+  </div>
+  <div id="favorites" class="movie-section container">
+    <h2>All Time Favorites</h2>
+    <div id="more-row" class="movie-row"></div>
+    <p id="home-status" class="status"></p>
+  </div>
+
+  <!-- Support: poster wall and contact form (js/contact.js sends it to php/contact.php) -->
+  <div class="section-support container" id="support">
+    <div class="support-grid">
+      <div class="support-posters">
+          <img src="assets/images/spiderman.jpg" alt="" />
+          <img src="assets/images/avengers-ultron.jpg" alt="" />
+          <img src="assets/images/aquaman.jpg" alt="" />
+          <img src="assets/images/harry-potter.jpg" alt="" />
+          <img src="assets/images/asal-eswed.jpg" alt="" />
+          <img src="assets/images/blue-elephant.jpg" alt="" />
+          <img src="assets/images/gaalatny-mogriman.jpg" alt="" />
+          <img src="assets/images/new-avengers.jpg" alt="" />
+          <img src="assets/images/new-avengers-assembled.jpg" alt="" />
+          <img class="wide" src="assets/images/spiderman-banner.jpg" alt="" />
+          <img class="wide" src="assets/images/la-la-land.jpg" alt="" />
+          <img src="assets/images/aquaman.jpg" alt="" />
+      </div>
+      <div class="support-form">
+        <h2>Contact Us</h2>
+        <p>Found a bug or have a movie to suggest? Send us a message.</p>
+        <form id="contact-form" action="php/contact.php" method="post">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" />
+            <span id="name-error" class="error"></span>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="text" id="email" />
+            <span id="email-error" class="error"></span>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" rows="6" cols="40"></textarea>
+            <span id="message-error" class="error"></span>
+          </div>
+          <div>
+            <button type="submit" class="btn-gold">Send message</button>
+          </div>
+        </form>
+        <p id="contact-status" class="status"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer-space"></div>
+  <div class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Home</h4>
+          <ul><li><a href="index.html">Categories</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Movies</h4>
+          <ul>
+            <li><a href="discover.html">Genres</a></li>
+            <li><a href="index.html#trending">Trending</a></li>
+            <li><a href="discover.html">New Release</a></li>
+            <li><a href="index.html#favorites">Popular</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Game</h4>
+          <ul><li><a href="game.html">Guess the Movie</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Tier List</h4>
+          <ul>
+            <li><a href="tierlist.html">Rank</a></li>
+            <li><a href="tierlist.html">Movies</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul><li><a href="contact.html">Contact Us</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect With Us</h4>
+          <div class="social-icons">
+            <a href="#" title="Facebook">f</a>
+            <a href="#" title="Twitter">t</a>
+            <a href="#" title="LinkedIn">in</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&#169;2026 MASREFLIX, All Rights Reserved</p>
+        <div class="footer-legal">
+          <a href="#">Terms of Use</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="text/javascript" src="js/DataManager.js"></script>
+  <script type="text/javascript" src="js/validation.js"></script>
+  <script type="text/javascript" src="js/ui.js"></script>
+  <script type="text/javascript" src="js/home.js"></script>
+  <script type="text/javascript" src="js/contact.js"></script>
+  <script type="text/javascript" src="js/header.js"></script>
+</body>
+</html>

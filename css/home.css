@@ -1,0 +1,104 @@
+/* home.css: the DVD header and the movie rows on index.html. Member 3. */
+
+.dvd-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  min-height: 720px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-color);
+  background:
+    radial-gradient(circle at 18% 24%, rgba(84, 35, 103, 0.34), transparent 34%),
+    radial-gradient(circle at 78% 38%, rgba(73, 33, 91, 0.18), transparent 40%),
+    var(--bg-main);
+}
+
+/* Left side: now playing and the disc carousel */
+.dvd-library { min-width: 0; display: flex; flex-direction: column; justify-content: center; padding: 40px 24px 40px 5vw; }
+.now-playing { max-width: 430px; min-height: 310px; padding: 0 0 0 16px; }
+.now-meta { color: var(--accent); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; margin-bottom: 12px; }
+.now-title { font-size: clamp(2.6rem, 4.3vw, 4rem); line-height: 0.95; margin-bottom: 18px; }
+.now-tagline { max-width: 340px; color: var(--text-muted); font-size: 0.82rem; margin-bottom: 28px; }
+.now-link { color: var(--accent); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.09em; border-bottom: 1px solid rgba(226, 181, 59, 0.45); padding-bottom: 4px; }
+.now-link:hover { color: var(--text-main); border-color: var(--accent); }
+
+.disc-track { position: relative; width: 100%; max-width: 520px; height: 260px; cursor: grab; touch-action: pan-y; user-select: none; }
+.disc-track.is-held { cursor: grabbing; }
+.disc-slot { position: absolute; left: 50%; top: 50%; width: 184px; height: 184px; transition: transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.disc-track.is-held .disc-slot { transition: none; }
+.disc-float { width: 100%; height: 100%; animation: disc-bob 5s ease-in-out infinite; }
+.disc-slot:nth-child(2) .disc-float { animation-duration: 5.9s; }
+.disc-slot:nth-child(3) .disc-float { animation-duration: 6.7s; }
+.disc-slot:nth-child(4) .disc-float { animation-duration: 5.3s; }
+.disc-slot:nth-child(5) .disc-float { animation-duration: 7.1s; }
+.disc {
+  position: relative; display: block; width: 100%; height: 100%; overflow: hidden; cursor: pointer;
+  border: 2px solid rgba(255, 255, 255, 0.58); border-radius: 50%;
+  background-size: cover; background-position: center;
+  box-shadow: 0 18px 34px -14px rgba(0, 0, 0, 0.8), inset 0 0 0 7px rgba(255, 255, 255, 0.1);
+}
+.disc.is-active { box-shadow: 0 0 0 3px var(--accent), 0 0 30px rgba(226, 181, 59, 0.28); }
+.disc-shine {
+  position: absolute; inset: 0; border-radius: 50%; mix-blend-mode: screen;
+  background: conic-gradient(from 45deg, transparent, rgba(83, 232, 255, 0.26), transparent 25%, rgba(255, 93, 216, 0.22), transparent 54%, rgba(244, 255, 126, 0.22), transparent);
+}
+.disc-hole {
+  position: absolute; left: 50%; top: 50%; width: 31px; height: 31px; transform: translate(-50%, -50%);
+  border: 6px solid rgba(243, 235, 244, 0.84); border-radius: 50%; background: var(--bg-main);
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.5);
+}
+@keyframes disc-bob {
+  0%, 100% { transform: translateY(-5px) rotate(-0.5deg); }
+  50% { transform: translateY(5px) rotate(0.5deg); }
+}
+
+/* Right side: the TV photo with the screen laid exactly over its glass */
+.tv-stage { position: relative; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 24px 24px; }
+.tv-floor {
+  position: absolute; left: -20%; right: -20%; bottom: -20px; height: 34%;
+  background-image:
+    linear-gradient(rgba(89, 57, 104, 0.55) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(89, 57, 104, 0.55) 1px, transparent 1px);
+  background-size: 56px 56px;
+  transform: perspective(380px) rotateX(58deg);
+  transform-origin: bottom;
+  -webkit-mask-image: linear-gradient(transparent, #000 70%);
+  mask-image: linear-gradient(transparent, #000 70%);
+}
+.tv { position: relative; width: 100%; max-width: 620px; filter: drop-shadow(0 24px 28px rgba(0, 0, 0, 0.6)); }
+.tv-photo { display: block; width: 100%; height: auto; }
+/* These four percentages are the glass of assets/images/header/tv.png */
+.tv-screen { position: absolute; left: 16.68%; top: 4.52%; width: 66.64%; height: 61.13%; overflow: hidden; border-radius: 9% / 12%; background: #08050b; isolation: isolate; }
+.tv-screen iframe, .screen-poster, .screen-signal { display: block; width: 100%; height: 100%; border: 0; }
+.screen-poster { position: relative; background: #020408; color: #fff; cursor: pointer; }
+.screen-poster img { display: block; width: 100%; height: 100%; object-fit: cover; opacity: 0.7; filter: saturate(0.72) contrast(1.08); }
+.scanlines { position: absolute; inset: 0; background: repeating-linear-gradient(0deg, transparent 0 3px, rgba(0, 0, 0, 0.22) 3px 5px); }
+.screen-play { position: absolute; left: 50%; top: 50%; width: 58px; height: 58px; transform: translate(-50%, -50%); border: 1px solid rgba(255, 255, 255, 0.7); border-radius: 50%; background: rgba(3, 7, 10, 0.72); }
+.screen-play::after { content: ""; position: absolute; left: 23px; top: 19px; border-left: 15px solid #fff; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+.screen-caption { position: absolute; left: 8px; right: 8px; bottom: 8%; font-size: 0.65rem; font-weight: 600; letter-spacing: 0.08em; text-shadow: 0 2px 4px #000; }
+.tv-channel {
+  position: absolute; left: 75.5%; top: 6.5%; width: 32px; height: 24px; cursor: pointer;
+  border: 1px solid rgba(226, 181, 59, 0.72); border-radius: var(--radius-sm);
+  background: rgba(16, 11, 21, 0.82); color: var(--accent); font-size: 0.6rem; font-weight: 600;
+}
+.tv-channel:hover { background: var(--accent); color: var(--bg-main); }
+.tv-hint { position: relative; margin-top: 28px; color: var(--text-muted); font-size: 0.65rem; letter-spacing: 0.13em; text-align: center; }
+
+/* Movie rows */
+.movie-section { margin-top: 48px; }
+.movie-section h2 { font-size: 2rem; margin-bottom: 18px; }
+
+@media (max-width: 900px) {
+  .dvd-hero { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .tv-stage { order: -1; padding: 24px 12px; }
+  .dvd-library { align-items: center; padding: 24px; text-align: center; }
+  .now-playing { padding: 0; min-height: 260px; }
+  .now-tagline { margin-left: auto; margin-right: auto; }
+}
+@media (max-width: 576px) {
+  .disc-track { height: 200px; }
+  .disc-slot { width: 140px; height: 140px; }
+  .screen-play { width: 40px; height: 40px; }
+  .screen-play::after { left: 15px; top: 12px; border-left-width: 11px; border-top-width: 7px; border-bottom-width: 7px; }
+  .screen-caption { display: none; }
+  .tv-channel { width: 24px; height: 18px; }
+}

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MASREFLIX | Tier List</title>
+  <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Manrope:wght@400;500;600&amp;display=swap" />
+  <link rel="stylesheet" type="text/css" href="css/global.css" />
+  <link rel="stylesheet" type="text/css" href="css/interactive.css" />
+</head>
+<body>
+  <!-- Navbar, same on every page -->
+  <div class="navbar">
+    <div class="container nav-content">
+      <a class="logo" href="index.html">MASREFLIX</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="game.html">Game</a></li>
+        <li><a href="tierlist.html" class="active">TierList</a></li>
+        <li><a href="watchlist.html">WatchList</a></li>
+        <li><a href="contact.html">Support</a></li>
+      </ul>
+      <div class="nav-actions">
+        <span>|</span>
+        <a href="discover.html" title="Search">&#128269;</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+  <div class="page-head">
+    <h1>Tier List</h1>
+    <p>Rank the movies from S (best) to D. Drag a poster onto a tier, or click a poster and then click the tier you want. Your ranking is saved in this browser.</p>
+  </div>
+
+  <div class="tier-layout">
+    <div class="tier-board" id="board">
+      <div class="tier-row"><button class="tier-label tier-s" type="button">S</button><div class="tier-drop"></div></div>
+      <div class="tier-row"><button class="tier-label tier-a" type="button">A</button><div class="tier-drop"></div></div>
+      <div class="tier-row"><button class="tier-label tier-b" type="button">B</button><div class="tier-drop"></div></div>
+      <div class="tier-row"><button class="tier-label tier-c" type="button">C</button><div class="tier-drop"></div></div>
+      <div class="tier-row"><button class="tier-label tier-d" type="button">D</button><div class="tier-drop"></div></div>
+    </div>
+
+    <div class="pool-panel">
+      <h2>Movies to be Ranked</h2>
+      <p id="poolHint">Drag posters out, or click one to select it.</p>
+      <div class="tier-pool" id="pool"></div>
+      <div class="pool-actions"><button class="btn-dark" id="resetBtn" type="button">Reset</button></div>
+    </div>
+  </div>
+</div>
+
+  <!-- Footer -->
+  <div class="footer-space"></div>
+  <div class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Home</h4>
+          <ul><li><a href="index.html">Categories</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Movies</h4>
+          <ul>
+            <li><a href="discover.html">Genres</a></li>
+            <li><a href="index.html#trending">Trending</a></li>
+            <li><a href="discover.html">New Release</a></li>
+            <li><a href="index.html#favorites">Popular</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Game</h4>
+          <ul><li><a href="game.html">Guess the Movie</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Tier List</h4>
+          <ul>
+            <li><a href="tierlist.html">Rank</a></li>
+            <li><a href="tierlist.html">Movies</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul><li><a href="contact.html">Contact Us</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect With Us</h4>
+          <div class="social-icons">
+            <a href="#" title="Facebook">f</a>
+            <a href="#" title="Twitter">t</a>
+            <a href="#" title="LinkedIn">in</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&#169;2026 MASREFLIX, All Rights Reserved</p>
+        <div class="footer-legal">
+          <a href="#">Terms of Use</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="text/javascript" src="js/tierlist.js"></script>
+</body>
+</html>

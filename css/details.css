@@ -1,0 +1,12 @@
+/* details.css: one movie on details.html. Member 3. */
+
+.details { display: flex; flex-wrap: wrap; gap: 40px; }
+.details.hidden { display: none; }
+.details-poster { width: 300px; max-width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; align-self: flex-start; border: 1px solid var(--border-color); border-radius: var(--radius-md); }
+.details-info { flex: 1; min-width: 280px; }
+.details-info h1 { font-size: 3.4rem; margin-bottom: 12px; }
+.details-meta { color: var(--text-muted); margin-bottom: 6px; }
+.details-genres { color: var(--accent); font-weight: 600; margin-bottom: 24px; }
+.details-info h3 { font-size: 1.1rem; margin-bottom: 8px; }
+.details-text { color: var(--text-muted); line-height: 1.7; max-width: 60ch; margin-bottom: 30px; }
+.details-actions { display: flex; flex-wrap: wrap; gap: 16px; }
