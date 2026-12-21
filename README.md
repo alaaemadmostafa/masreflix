@@ -1,6 +1,9 @@
 # MASREFLIX
 
 Movie explorer website. Project for CNC111 Network and Web Programming, E-JUST.
+Alaa Emad 320250330
+Reham Mohamed 320250332
+Menna Majed 320250322
 
 ## Features
 - Search movies (English and Arabic titles) and filter by genre
